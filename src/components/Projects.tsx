@@ -1,3 +1,4 @@
+
 import { useState } from 'react';
 import {
   ExternalLink,
@@ -7,6 +8,7 @@ import {
   LayoutTemplate,
   Globe,
   Coffee,
+  House,
   type LucideIcon,
 } from 'lucide-react';
 import Reveal from '@/components/Reveal';
@@ -30,6 +32,7 @@ const FILTERS = [
   'Beauty & Makeup',
   'Bakery',
   'Gym & Fitness',
+  'Interior Design',
 ];
 
 const projects: Project[] = [
@@ -109,6 +112,17 @@ const projects: Project[] = [
     url: 'https://marvelous-elf-2dde6f.netlify.app/',
     icon: Palette,
     accent: 'from-violet-400/25 via-purple-500/20 to-fuchsia-600/20',
+  },
+  {
+    number: '08',
+    name: 'CASAÉ Interiors',
+    category: 'Luxury Interior Design Website',
+    filter: 'Interior Design',
+    description:
+      'A premium, elegant and responsive interior design studio website featuring beautiful spaces, curated projects and consultation sections.',
+    url: 'https://casa-interiors-luxur-eu49.bolt.host',
+    icon: House,
+    accent: 'from-amber-200/25 via-stone-400/15 to-orange-500/20',
   },
 ];
 
