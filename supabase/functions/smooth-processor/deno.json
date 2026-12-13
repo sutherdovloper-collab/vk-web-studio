@@ -1,0 +1,14 @@
+{
+    "nodeModulesDir": "auto",
+    "compilerOptions": {
+        "lib": [
+            "deno.ns",
+            "dom",
+            "dom.iterable",
+            "dom.asynciterable"
+        ]
+    },
+    "imports": {
+        "openai": "npm:openai@^4.104.0"
+    }
+}

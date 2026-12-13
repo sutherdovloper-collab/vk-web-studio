@@ -9,6 +9,7 @@ import {
   Globe,
   Coffee,
   House,
+  Wrench,
   type LucideIcon,
 } from 'lucide-react';
 import Reveal from '@/components/Reveal';
@@ -33,6 +34,7 @@ const FILTERS = [
   'Bakery',
   'Gym & Fitness',
   'Interior Design',
+  'Automotive',
 ];
 
 const projects: Project[] = [
@@ -124,10 +126,22 @@ const projects: Project[] = [
     icon: House,
     accent: 'from-amber-200/25 via-stone-400/15 to-orange-500/20',
   },
+  {
+    number: '09',
+    name: 'Karoo Thanani Garage',
+    category: 'Automotive Website',
+    filter: 'Automotive',
+    description:
+      'A modern garage website for an automotive business in Mithi, featuring engine repair and auto body work.',
+    url: 'https://incredible-melba-cde09e.netlify.app',
+    icon: Wrench,
+    accent: 'from-slate-400/20 via-zinc-500/15 to-orange-500/25',
+  },
 ];
 
 function ProjectCard({ project }: { project: Project }) {
   const Icon = project.icon;
+
   return (
     <a
       href={project.url}
@@ -150,21 +164,25 @@ function ProjectCard({ project }: { project: Project }) {
             backgroundSize: '24px 24px',
           }}
         />
+
         <div className="relative flex h-full flex-col justify-between p-4">
           <div className="flex items-center justify-between">
             <span className="rounded-md border border-white/10 bg-ink-950/60 px-2.5 py-1 font-mono text-[10px] text-lavender-200/70 backdrop-blur-sm">
               vk-studio / project-{project.number}
             </span>
+
             <span className="flex gap-1">
               <span className="h-2 w-2 rounded-full bg-rose-300/50" />
               <span className="h-2 w-2 rounded-full bg-amber-300/50" />
               <span className="h-2 w-2 rounded-full bg-emerald-300/50" />
             </span>
           </div>
+
           <div className="flex items-end justify-between">
             <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/15 bg-ink-950/60 text-neon backdrop-blur-sm transition-transform duration-500 group-hover:scale-110">
               <Icon size={22} />
             </div>
+
             <span className="font-mono text-3xl font-bold text-white/[0.08] transition-colors duration-500 group-hover:text-neon/25">
               {project.number}
             </span>
@@ -176,12 +194,15 @@ function ProjectCard({ project }: { project: Project }) {
         <p className="font-mono text-[10px] uppercase tracking-widest text-neon/80">
           {project.category}
         </p>
+
         <h3 className="mt-1.5 text-base font-semibold text-white">
           {project.name}
         </h3>
+
         <p className="mt-2 flex-1 text-sm leading-relaxed text-lavender-200/65">
           {project.description}
         </p>
+
         <span className="mt-4 inline-flex w-fit items-center gap-1.5 rounded-full border border-neon/30 bg-neon/10 px-4 py-2 text-xs font-medium text-neon transition-all duration-300 group-hover:bg-neon/20 group-hover:shadow-[0_0_16px_-2px_rgba(179,136,255,0.6)]">
           Visit Live Website
           <ExternalLink size={13} />
@@ -205,15 +226,17 @@ export default function Projects() {
         aria-hidden
         className="absolute right-0 top-1/4 h-80 w-80 rounded-full bg-neon-dim/10 blur-[130px]"
       />
+
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
           <p className="section-tag">Selected work</p>
+
           <h2 className="mt-4 text-3xl font-bold text-white md:text-4xl">
             Featured Projects
           </h2>
+
           <p className="mt-4 max-w-xl text-lavender-200/70">
-            Real websites, live on the web — each designed and built to make
-            its brand stand out.
+            Website concepts and live projects, each designed to give its brand a distinctive online presence.
           </p>
         </Reveal>
 
