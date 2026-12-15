@@ -45,8 +45,7 @@ const projects: Project[] = [
     name: 'LUMIÈRE Beauty Salon',
     category: 'Beauty & Salon Website',
     filter: 'Beauty & Salon',
-    description:
-      'An elegant beauty salon website with a luxurious visual style and booking experience.',
+    description: 'An elegant beauty salon website with a luxurious visual style and booking experience.',
     url: 'https://lumi-re-beauty-salon-iohp.bolt.host',
     icon: Sparkles,
     accent: 'from-rose-400/25 via-fuchsia-500/15 to-violet-600/25',
@@ -56,8 +55,7 @@ const projects: Project[] = [
     name: 'KARACHI / EATS',
     category: 'Food & Travel Guide',
     filter: 'Food & Travel',
-    description:
-      "A modern food discovery website celebrating Karachi's food culture.",
+    description: "A modern food discovery website celebrating Karachi's food culture.",
     url: 'https://tuatara-gzlchx.my.canva.site/dahbdggrr7g',
     icon: UtensilsCrossed,
     accent: 'from-amber-400/25 via-orange-500/15 to-rose-600/25',
@@ -67,8 +65,7 @@ const projects: Project[] = [
     name: 'DREAMYVERSE',
     category: 'Website Project',
     filter: 'Website Project',
-    description:
-      'A creative website project designed to deliver a memorable digital experience.',
+    description: 'A creative website project designed to deliver a memorable digital experience.',
     url: 'https://jovial-semolina-0178bb.netlify.app/',
     icon: Palette,
     accent: 'from-violet-400/25 via-neon-dim/20 to-indigo-600/25',
@@ -78,8 +75,7 @@ const projects: Project[] = [
     name: 'LUXE CAFÉ',
     category: 'Website Project',
     filter: 'Website Project',
-    description:
-      'A stylish café website crafted to give the brand a polished online presence.',
+    description: 'A stylish café website crafted to give the brand a polished online presence.',
     url: 'https://lovely-tapioca-e306a8.netlify.app/',
     icon: Coffee,
     accent: 'from-amber-300/20 via-rose-400/15 to-violet-600/25',
@@ -89,8 +85,7 @@ const projects: Project[] = [
     name: 'GOLDEN CRUMB BAKERY',
     category: 'Bakery Website',
     filter: 'Bakery',
-    description:
-      'A custom website built with a focus on clean design and smooth usability.',
+    description: 'A custom website built with a focus on clean design and smooth usability.',
     url: 'https://verdant-zuccutto-12e1d9.netlify.app/',
     icon: Globe,
     accent: 'from-emerald-400/15 via-teal-500/10 to-violet-600/25',
@@ -100,8 +95,7 @@ const projects: Project[] = [
     name: 'IRONCORE FITNESS',
     category: 'Gym & Fitness Website',
     filter: 'Gym & Fitness',
-    description:
-      'A modern web design project shaped around clarity, style and responsiveness.',
+    description: 'A modern web design project shaped around clarity, style and responsiveness.',
     url: 'https://tubular-hummingbird-7e7031.netlify.app/',
     icon: LayoutTemplate,
     accent: 'from-sky-400/15 via-indigo-500/15 to-violet-600/25',
@@ -111,8 +105,7 @@ const projects: Project[] = [
     name: 'GLOW & BLUSH',
     category: 'Beauty & Makeup Store',
     filter: 'Beauty & Makeup',
-    description:
-      'A creative website project designed to deliver a memorable digital experience.',
+    description: 'A creative website project designed to deliver a memorable digital experience.',
     url: 'https://marvelous-elf-2dde6f.netlify.app/',
     icon: Palette,
     accent: 'from-violet-400/25 via-purple-500/20 to-fuchsia-600/20',
@@ -122,8 +115,7 @@ const projects: Project[] = [
     name: 'CASAÉ Interiors',
     category: 'Luxury Interior Design Website',
     filter: 'Interior Design',
-    description:
-      'A premium, elegant and responsive interior design studio website featuring beautiful spaces, curated projects and consultation sections.',
+    description: 'A premium, elegant and responsive interior design studio website featuring beautiful spaces, curated projects and consultation sections.',
     url: 'https://casa-interiors-luxur-eu49.bolt.host',
     icon: House,
     accent: 'from-amber-200/25 via-stone-400/15 to-orange-500/20',
@@ -133,8 +125,7 @@ const projects: Project[] = [
     name: 'Karoo Thanani Garage',
     category: 'Automotive Website',
     filter: 'Automotive',
-    description:
-      'A modern garage website for an automotive business in Mithi, featuring engine repair and auto body work.',
+    description: 'A modern garage website for an automotive business in Mithi, featuring engine repair and auto body work.',
     url: 'https://incredible-melba-cde09e.netlify.app',
     icon: Wrench,
     accent: 'from-slate-400/20 via-zinc-500/15 to-orange-500/25',
@@ -144,8 +135,7 @@ const projects: Project[] = [
     name: 'FLEURÉ Floral Studio',
     category: 'Luxury Florist Website',
     filter: 'Florist',
-    description:
-      'A luxury florist website concept featuring elegant floral arrangements, romantic styling and a beautiful responsive design.',
+    description: 'A luxury florist website concept featuring elegant floral arrangements, romantic styling and a beautiful responsive design.',
     url: 'https://luxury-flower-shop-w-0cgj.bolt.host',
     icon: Flower2,
     accent: 'from-rose-300/25 via-pink-500/20 to-red-900/25',
@@ -154,6 +144,9 @@ const projects: Project[] = [
 
 function ProjectCard({ project }: { project: Project }) {
   const Icon = project.icon;
+  const [imageFailed, setImageFailed] = useState(false);
+
+  const screenshotUrl = `https://s.wordpress.com/mshots/v1/${encodeURIComponent(project.url)}?w=1200`;
 
   return (
     <a
@@ -162,45 +155,43 @@ function ProjectCard({ project }: { project: Project }) {
       rel="noopener noreferrer"
       className="glow-card group flex h-full flex-col overflow-hidden"
     >
-      <div
-        className={cn(
-          'relative h-40 bg-gradient-to-br',
-          project.accent
-        )}
-      >
-        <div
-          aria-hidden
-          className="absolute inset-0 opacity-30"
-          style={{
-            backgroundImage:
-              'linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px)',
-            backgroundSize: '24px 24px',
-          }}
-        />
-
-        <div className="relative flex h-full flex-col justify-between p-4">
-          <div className="flex items-center justify-between">
-            <span className="rounded-md border border-white/10 bg-ink-950/60 px-2.5 py-1 font-mono text-[10px] text-lavender-200/70 backdrop-blur-sm">
-              vk-studio / project-{project.number}
-            </span>
-
-            <span className="flex gap-1">
-              <span className="h-2 w-2 rounded-full bg-rose-300/50" />
-              <span className="h-2 w-2 rounded-full bg-amber-300/50" />
-              <span className="h-2 w-2 rounded-full bg-emerald-300/50" />
-            </span>
-          </div>
-
-          <div className="flex items-end justify-between">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/15 bg-ink-950/60 text-neon backdrop-blur-sm transition-transform duration-500 group-hover:scale-110">
-              <Icon size={22} />
+      <div className="relative h-48 overflow-hidden bg-ink-900">
+        {!imageFailed ? (
+          <img
+            src={screenshotUrl}
+            alt={`${project.name} website preview`}
+            loading="lazy"
+            className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+            onError={() => setImageFailed(true)}
+          />
+        ) : (
+          <div className={cn('relative flex h-full items-center justify-center bg-gradient-to-br', project.accent)}>
+            <div className="flex flex-col items-center gap-3 text-neon">
+              <Icon size={42} />
+              <span className="font-mono text-xs text-white/70">
+                {project.name}
+              </span>
             </div>
-
-            <span className="font-mono text-3xl font-bold text-white/[0.08] transition-colors duration-500 group-hover:text-neon/25">
-              {project.number}
-            </span>
           </div>
+        )}
+
+        <div className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-ink-950/30" />
+
+        <div className="absolute inset-x-0 top-0 flex items-center justify-between p-4">
+          <span className="rounded-md border border-white/10 bg-ink-950/70 px-2.5 py-1 font-mono text-[10px] text-lavender-200 backdrop-blur-sm">
+            vk-studio / project-{project.number}
+          </span>
+
+          <span className="flex gap-1">
+            <span className="h-2 w-2 rounded-full bg-rose-300" />
+            <span className="h-2 w-2 rounded-full bg-amber-300" />
+            <span className="h-2 w-2 rounded-full bg-emerald-300" />
+          </span>
         </div>
+
+        <span className="absolute bottom-3 right-4 font-mono text-3xl font-bold text-white/70">
+          {project.number}
+        </span>
       </div>
 
       <div className="flex flex-1 flex-col p-5">
