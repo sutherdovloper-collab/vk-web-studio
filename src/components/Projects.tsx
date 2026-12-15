@@ -10,6 +10,7 @@ import {
   Coffee,
   House,
   Wrench,
+  Flower2,
   type LucideIcon,
 } from 'lucide-react';
 import Reveal from '@/components/Reveal';
@@ -35,6 +36,7 @@ const FILTERS = [
   'Gym & Fitness',
   'Interior Design',
   'Automotive',
+  'Florist',
 ];
 
 const projects: Project[] = [
@@ -136,6 +138,17 @@ const projects: Project[] = [
     url: 'https://incredible-melba-cde09e.netlify.app',
     icon: Wrench,
     accent: 'from-slate-400/20 via-zinc-500/15 to-orange-500/25',
+  },
+  {
+    number: '10',
+    name: 'FLEURÉ Floral Studio',
+    category: 'Luxury Florist Website',
+    filter: 'Florist',
+    description:
+      'A luxury florist website concept featuring elegant floral arrangements, romantic styling and a beautiful responsive design.',
+    url: 'https://luxury-flower-shop-w-0cgj.bolt.host',
+    icon: Flower2,
+    accent: 'from-rose-300/25 via-pink-500/20 to-red-900/25',
   },
 ];
 
