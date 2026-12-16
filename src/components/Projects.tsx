@@ -11,6 +11,7 @@ import {
   House,
   Wrench,
   Flower2,
+  Building2,
   type LucideIcon,
 } from 'lucide-react';
 import Reveal from '@/components/Reveal';
@@ -31,12 +32,14 @@ const FILTERS = [
   'All',
   'Beauty & Salon',
   'Food & Travel',
+  'Website Project',
   'Beauty & Makeup',
   'Bakery',
   'Gym & Fitness',
   'Interior Design',
   'Automotive',
   'Florist',
+  'Real Estate',
 ];
 
 const projects: Project[] = [
@@ -139,6 +142,16 @@ const projects: Project[] = [
     url: 'https://luxury-flower-shop-w-0cgj.bolt.host',
     icon: Flower2,
     accent: 'from-rose-300/25 via-pink-500/20 to-red-900/25',
+  },
+  {
+    number: '11',
+    name: 'NESTORA Real Estate',
+    category: 'Premium Real Estate Website',
+    filter: 'Real Estate',
+    description: 'A premium real estate website concept featuring elegant property listings, advanced search filters and sophisticated property detail pages.',
+    url: 'https://animated-mermaid-ce4f74.netlify.app/',
+    icon: Building2,
+    accent: 'from-amber-200/25 via-stone-400/15 to-yellow-700/25',
   },
 ];
 
