@@ -159,7 +159,10 @@ function ProjectCard({ project }: { project: Project }) {
   const Icon = project.icon;
   const [imageFailed, setImageFailed] = useState(false);
 
-  const screenshotUrl = `https://s.wordpress.com/mshots/v1/${encodeURIComponent(project.url)}?w=1200`;
+  const screenshotUrl =
+    project.number === '11'
+      ? '/images/nestora-homepage.webp'
+      : `https://s.wordpress.com/mshots/v1/${encodeURIComponent(project.url)}?w=1200`;
 
   return (
     <a
